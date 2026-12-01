@@ -1,16 +1,16 @@
 # Projetos
 
-Cada projeto tem uma pasta própria neste formato:
+Entregas do **Fassio Invest** e demais exercícios do portfólio. Cada item tem uma pasta própria neste formato:
 
 ```
-NN-nome-do-projeto/
-├── README.md   ← pergunta de negócio, dados, solução, painel, insights, o que aprendi
-├── dados/      ← dados extraídos do Banco Central
-├── scripts/    ← código da extração
+NN-nome-da-entrega/
+├── README.md   ← objetivo, dados, solução, resultado, o que aprendi
+├── dados/      ← dados fictícios ou públicos (nunca dados pessoais de carteira)
+├── scripts/    ← consultas, SQL e código Python
 ├── powerbi/    ← arquivo .pbix
-└── imagens/    ← capa e prints do painel
+└── imagens/    ← capa e prints
 ```
 
-## Lista de projetos
+## Lista
 
-*Os primeiros projetos entram em breve.*
+*Em construção.* As primeiras entregas entram aqui conforme o roteiro do Fassio Invest avançar (modelagem e Excel/Power Query, Power BI e DAX, SQL, Python, IA e MVP).
