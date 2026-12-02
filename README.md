@@ -22,6 +22,17 @@ Um possível desdobramento futuro é transformar o dashboard em aplicativo ou Sa
 
 Em vez de exercícios isolados, o portfólio acompanha um único produto de ponta a ponta: ingestão e modelagem, indicadores, automação de cotações e um MVP usável. A ideia é mostrar, com um caso concreto do mercado financeiro, proficiência no que costuma ser pedido em vagas de análise de dados.
 
+## Método e documentos
+
+Antes de construir, o produto passa por quatro documentos, em [`docs/`](docs/):
+
+1. [Descoberta](docs/01-descoberta.md): benchmark de Kinvo, Gorila, Investidor10, Status Invest e B3; dores do mercado; o que ninguém faz.
+2. [Estrutura da versão 1](docs/02-estrutura.md): a dor principal, as abas e a pergunta que cada uma responde, o que fica para depois.
+3. PRD: conteúdo de cada aba, histórias e critérios de aceite *(próximo)*.
+4. Design system e arquitetura: regras visuais, modelo de dados e decisões técnicas.
+
+Depois disso, a construção é feita uma tela por vez.
+
 ## Status
 
 **Em construção.** As pastas de entrega, o modelo de dados e os painéis entram aqui conforme cada fase for concluída.
