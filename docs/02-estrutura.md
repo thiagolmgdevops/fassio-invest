@@ -140,6 +140,19 @@ Ajustes de Thiago no protótipo (01/12):
 Regras que vieram da planilha: ativo sem cotação mostra "sem cotação", nunca −100%; linha sem dado
 não aparece; cada coluna tem nome sem ambiguidade (resultado ≠ peso).
 
+### Ideias modeladas do Investidor10 (aprovadas por Thiago, 03/12)
+
+Nenhuma cria aba nova. São inspiração de funcionalidade: textos, dados e visual deles não são copiados.
+
+| Ideia | Onde entra | Como fica no Fassio Invest |
+|---|---|---|
+| **Ficha do ativo** | Ao tocar num ativo, em qualquer aba | O que é em duas frases; preço e histórico; proventos; nos fundos e ETFs, maiores posições, países, taxa, moeda e bolsa; riscos; "sua posição", se o usuário tiver o ativo. Todo dado com fonte e data; sem dado aparece "sem dado", nunca 0% |
+| **Meus favoritos** | Minha carteira, filtro "Acompanhando" | Lista feita só pelo usuário, com ativos que ele ainda não tem; não entra no patrimônio nem no aporte |
+| **Se eu tivesse investido** | Dentro da ficha | Valor e período escolhidos pelo usuário, comparados com CDI e inflação; mostra também a pior queda e "resultado passado não garante o futuro" |
+
+Regras: a ficha não tem nota, "vale a pena?", preço-alvo da Fassio nem botão de compra, e traz o aviso
+"Conteúdo informativo. Não é recomendação." As fontes de dados e o direito de uso se decidem na arquitetura.
+
 ## 5. O que fica fora da v1 (e por quê)
 
 | Fica para depois | Motivo |
@@ -151,6 +164,9 @@ não aparece; cada coluna tem nome sem ambiguidade (resultado ≠ peso).
 | Open Finance, celular, vários usuários, cobrança | Fora do MVP local |
 | **Versão 2 · N11 · Lançar por voz** (decidido por Thiago, 01/12) | A pessoa grava um áudio no app ("comprei 100 ITSA4 a 10,50") → voz vira texto → IA monta o lançamento → app mostra cartão de confirmação → só grava depois do "confirmo". Se fica no grátis ou no premium decide-se quando o app for vendido |
 | **Versão 3 · N12 · Assistente no WhatsApp** (ideia de Thiago, 01/12, não esquecer) | Resumo diário, notícias dos ativos da carteira, pergunta "fez algum aporte?", edição por voz. Mais complexo: exige servidor (conflita com "local primeiro"), API oficial do WhatsApp, cuidado com a CVM (informar, não recomendar) e LGPD |
+| Comparar dois ativos, alerta de preço criado pelo usuário, aviso de concentração com limite do usuário, aulas curtas (proposta de 03/12) | Versão 2: úteis, mas não resolvem a dor principal |
+| Notícias só dos ativos da carteira (proposta de 03/12) | Depois: depende de fonte com direito de uso |
+| Lista de ativos que a Fassio acompanha; consultoria (adiadas por Thiago, 03/12) | Próximas versões: a lista pode ser lida como indicação e as duas pedem análise de advogado |
 
 ## 6. Regras de simplicidade (valem para todas as abas)
 
